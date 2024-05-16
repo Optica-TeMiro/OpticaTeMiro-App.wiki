@@ -21,7 +21,9 @@ Actualmente los integrantes del grupo somos:
 
 ## [Sitio web operativo en Internet (2024)](https://opticatemiro.000webhostapp.com) 
 
+## [Link app](https://github.com/Optica-TeMiro/OpticaTeMiro-App)
 
+## [Link web](https://github.com/Optica-TeMiro/OpticaTeMiro-Web)
 
 # Registro de Ceremonias
 ## [Sprint 0](https://github.com/Optica-TeMiro/OpticaTeMiro-App/tree/develop/Documentación/Ceremonias/Sprint%200/) 
