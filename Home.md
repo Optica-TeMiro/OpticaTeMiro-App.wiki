@@ -17,9 +17,11 @@ Actualmente los integrantes del grupo somos:
 
 ## [Enlace al Repositorio Original (2022)](https://github.com/marioG130/ISPC-ProgramadorWeb-PI.git)
 
+## [Enlace al proyecto app (2023)](https://github.com/marioG130/TeMiroApp.git)
+
 ## [Sitio web operativo en Internet (2024)](https://opticatemiro.000webhostapp.com) 
 
-## [Enlace al proyecto app (2023)](https://github.com/marioG130/TeMiroApp.git)
+
 
 # Registro de Ceremonias
 ## [Sprint 0](https://github.com/Optica-TeMiro/OpticaTeMiro-App/tree/develop/Documentación/Ceremonias/Sprint%200/) 
