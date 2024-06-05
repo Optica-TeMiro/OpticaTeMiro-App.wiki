@@ -30,5 +30,5 @@ Actualmente los integrantes del grupo somos:
 
 ## [Sprint 1](https://github.com/Optica-TeMiro/OpticaTeMiro-App/tree/main/Documentaci%C3%B3n/Ceremonias/Sprint%201)
 
-## [Sprint 1](https://github.com/Optica-TeMiro/OpticaTeMiro-App/tree/main/Documentaci%C3%B3n/Ceremonias/Sprint%202)
+## [Sprint 2](https://github.com/Optica-TeMiro/OpticaTeMiro-App/tree/main/Documentaci%C3%B3n/Ceremonias/Sprint%202)
 
