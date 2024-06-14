@@ -25,6 +25,8 @@ Actualmente los integrantes del grupo somos:
 
 ## [Link web](https://github.com/Optica-TeMiro/OpticaTeMiro-Web)
 
+## [Link elevator pitch](https://www.youtube.com/watch?v=qYEUxsnOIuQ)
+
 # Registro de Ceremonias
 ## [Sprint 0](https://github.com/Optica-TeMiro/OpticaTeMiro-App/tree/develop/Documentación/Ceremonias/Sprint%200/) 
 
